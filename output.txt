@@ -1,0 +1,119 @@
+
+===== CATEGORY 1: OPEN-ENDED =====
+
+Q: Summarize the history of poker and how it became a popular competitive sport.
+A:  Poker, originally based on earlier Persian games like As-Nas, has a rich and varied history that dates back to the 16th century. The game as we know it today evolved from various French and German card games in the New Orleans area of the United States during the early 19th century.
+
+The term "poker" was first recorded in print in a book titled "Round the World," by George P. Chetwode, which was published in London in 1825. However, the modern poker game didn't gain widespread popularity until it reached the West Coast of the U.S., particularly California, during the gold rush in the mid-1800s.
+
+The introduction of the five-card draw around 1875 is considered a significant milestone in the evolution of poker. This version allowed for more strategic play and became increasingly popular. The straight flush was also introduced around this time.
+
+In the early 20th century, poker began to gain recognition as a competitive sport. The first official World Series of Poker (WSOP) took place in 1970, organized by Benny Binion in Las Vegas. It consisted of just seven events and a $5,000 buy-in for the main event, which was won by Johnny Moss.
+
+The WSOP grew significantly over the years, introducing more events and attracting international players. In 1972, the main event prize pool surpassed $100,000 for the first time, and in 1973, it reached $300,000.
+
+The World Poker Tour (WPT) was launched in 2002, bringing televised poker to a wider audience and further increasing the game's popularity. Online poker also gained prominence around this time, with the first online poker room, Planet Poker, launching in 1998.
+
+In 2003, Chris Moneymaker qualified for the WSOP main event through an online satellite tournament and went on to win it, earning a $2.5 million prize and sparking what became known as the "Moneymaker Effect." This led to a massive increase in both live and online poker participation.
+
+Since then, poker has continued to grow as a competitive sport, with various international tournaments, professional players, and numerous television shows dedicated to the game. It's now a significant part of popular culture and continues to attract millions of players worldwide.
+------------------------------------------------------------
+
+Q: Describe the key differences between AI and traditional programming, and how AI is changing everyday life.
+A:  AI (Artificial Intelligence) and traditional programming differ primarily in their approach to solving problems and making decisions.
+
+1. Problem-Solving Approach: Traditional programming follows a rule-based approach where the programmer writes explicit instructions for a computer to follow. The computer executes these instructions to solve a problem or perform a task. On the other hand, AI systems learn patterns from data and use algorithms to make decisions without being explicitly programmed for every possible situation.
+
+2. Decision Making: Traditional programming relies on if-else statements or switch cases to make decisions based on specific conditions. In contrast, AI systems can learn from examples and make decisions by understanding the context and learning patterns from large amounts of data. This makes AI more adaptable and capable of handling complex and dynamic scenarios.
+
+3. Learning and Improvement: Traditional programs cannot learn or improve their performance on their own. They only execute the tasks as programmed. AI systems, however, can learn from their mistakes and improve their performance over time through a process called machine learning.
+
+AI is changing everyday life in numerous ways:
+
+1. Personalized Recommendations: AI algorithms power recommendation systems used by companies like Amazon, Netflix, and Spotify to suggest products or content based on individual preferences.
+
+2. Voice Assistants: AI-powered voice assistants like Siri, Alexa, and Google Assistant have become common in homes, making everyday tasks easier through voice commands.
+
+3. Healthcare: AI is being used in healthcare for diagnosis, drug discovery, and patient care. For example, AI can help doctors diagnose diseases by analyzing medical images or electronic health records more accurately and quickly than humans.
+
+4. Autonomous Vehicles: AI is at the heart of autonomous vehicles, enabling them to navigate roads safely without human intervention. This has the potential to revolutionize transportation by improving safety, reducing traffic congestion, and increasing mobility for people who cannot drive.
+
+5. Customer Service: AI chatbots are being used in customer service to handle routine queries quickly and efficiently, freeing up human agents for more complex issues.
+
+6. Smart Homes: AI is enabling the development of smart home devices that can automate tasks such as adjusting temperatures, turning lights on/off, and locking doors based on user preferences or habits.
+------------------------------------------------------------
+
+Q: Explain the importance of a skincare routine and what ingredients a beginner should look for.
+A:  A skincare routine plays a crucial role in maintaining healthy, radiant, and youthful-looking skin. It helps to cleanse, nourish, protect, and maintain the skin's overall health and appearance. Here are some reasons why having a skincare routine is essential:
+
+1. Cleanses impurities: A good skincare routine starts with cleansing the skin to remove dirt, makeup, oil, and other impurities that accumulate throughout the day. This helps prevent acne, blackheads, and clogged pores.
+
+2. Nourishes the skin: A proper skincare regimen includes using moisturizers, serums, and creams to provide essential nutrients and hydration to the skin. Proper hydration helps maintain the skin's natural barrier function, promoting a more youthful appearance and reducing the signs of aging.
+
+3. Protects from environmental factors: Sun exposure is one of the leading causes of premature aging, sunspots, and skin cancer. A skincare routine that includes broad-spectrum sunscreen can help protect your skin from harmful UV rays and prevent damage.
+
+4. Prevents breakouts and acne: A consistent skincare regimen helps keep the skin clean, balanced, and free of excess oil, which can contribute to breakouts and acne.
+
+5. Reduces signs of aging: Incorporating anti-aging products such as retinoids, antioxidants, peptides, and hyaluronic acid into your skincare routine can help minimize the appearance of fine lines, wrinkles, and age spots, improving skin texture and tone.
+
+For beginners, it's essential to focus on building a simple yet effective skincare regimen that caters to their specific skin type and concerns. Here are some ingredients to look for in each step of your routine:
+
+1. Cleanser: Choose a gentle cleanser suitable for your skin type (oily, dry, combination, or sensitive). Look for cleansers with hydrating ingredients like glycerin, ceramides, and hyaluronic acid, as well as mild surfactants such as sodium lauryl sulfoacetate or decyl glucoside.
+
+2. Toner: A toner helps balance the skin's pH levels, remove any remaining traces of cleanser, and provide additional hydration. Look for toners with hyaluronic acid, aloe vera, green tea extract, or witch hazel to soothe and refresh the skin.
+
+3. Serum: A lightweight, fast-absorbing serum is essential for delivering active ingredients deep into the skin. For beginners, look for serums containing hyaluronic acid for hydration, vitamin C for brightening and antioxidant protection, or retinol for anti-aging benefits.
+
+4. Moisturizer: Choose a moisturizer that suits your skin type (oily, dry, combination, or sensitive) and provides adequate hydration without causing breakouts. Ingredients like glycerin, ceramides, squalane, and shea butter can help lock in moisture, while niacinamide, peptides, and antioxidants may provide additional benefits such as reducing redness or improving skin texture.
+
+5. Sunscreen: A broad-spectrum sunscreen with SPF 30 or higher is essential for protecting the skin from harmful UV rays. Look for mineral (physical) sunscreens containing zinc oxide and/or titanium dioxide, as they are generally less likely to cause irritation compared to chemical sunscreens. Alternatively, chemical sunscreens with ingredients like avobenzone, octisalate, and oxybenzone can also be effective if you don't have sensitive skin.
+
+By incorporating these essential skincare steps and ingredients into your routine, you can help maintain healthy, glowing skin for years to come. Always remember that everyone's skin is unique, so it's important to pay attention to how your skin reacts to different products and adjust your routine accordingly. If you have specific concerns or skin issues, consult a dermatologist or skincare professional for personalized advice.
+------------------------------------------------------------
+
+===== CATEGORY 2: REASONING WITH PROMPT ENGINEERING =====
+
+Q: A player holds: King of spades, King of hearts, King of clubs, 3 of diamonds, 7 of hearts. Strong or weak?
+A:  STRONG
+This hand has a 'Three of a Kind' with Kings and is further supported by a pair (7 of hearts). So it's classified as STRONG in poker terms.
+------------------------------------------------------------
+
+Q: The dish contains: salmon, quinoa, avocado, spinach, and lemon juice. Healthy or unhealthy?
+A:  The dish containing salmon, quinoa, avocado, spinach, and lemon juice is HEALTHY. These ingredients are rich in proteins, complex carbohydrates, healthy fats, vitamins, and minerals.
+------------------------------------------------------------
+
+Q: You are in the middle of the court, your opponent is out of position on the left side. What shot should you play and why?
+A:  Given the situation where you are in the middle of the court and your opponent is out of position on the left side, it's a good opportunity to play a cross-court smash or a down-the-line (DTL) smash.
+
+Reasoning:
+1. Cross-court smash: This shot is effective because it moves diagonally across the court from your right to their left, taking advantage of their out-of-position location and making it difficult for them to reach or return effectively.
+2. Down-the-line (DTL) smash: A DTL smash goes straight along the sideline towards the back of the court on the same side where your opponent is out of position. This shot can catch them off guard since it's less predictable compared to a cross-court shot. However, it requires precise control and timing to execute successfully due to its narrow margin for error.
+3. Drop shot or lob could also be considered, but in this situation, they might not be the best options because your opponent is already out of position, making it less likely that they can easily take advantage of a drop shot (since they're far from the net) or lob (since they have time to move towards the ball).
+4. A drive or clear could also work in this situation, but a smash would generally be more aggressive and potentially score points faster than these other options.
+------------------------------------------------------------
+
+===== CATEGORY 3: SINGLE-WORD ANSWERS =====
+
+Q: Answer with only True or False, no explanation: In badminton, a match is typically played as best of 3 games.
+A:  True
+------------------------------------------------------------
+
+Q: Answer with only True or False, no explanation: In poker, a flush beats a full house.
+A:  True
+------------------------------------------------------------
+
+Q: Answer with only True or False, no explanation: Reading books regularly has been shown to improve empathy and reduce stress.
+A:  True
+------------------------------------------------------------
+
+Q: Answer with only True or False, no explanation: SPF in sunscreen stands for Sun Protection Formula.
+A:  True
+------------------------------------------------------------
+
+Q: Answer with only True or False, no explanation: GPT stands for Generative Pre-trained Transformer.
+A:  True
+------------------------------------------------------------
+
+Q: Answer with only True or False, no explanation: Sushi originally came from China.
+A:  False
+------------------------------------------------------------
