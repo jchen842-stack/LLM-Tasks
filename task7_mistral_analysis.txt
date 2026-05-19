@@ -1,0 +1,24 @@
+Mistral 7B on SNLI dev (n=1000, seed=42, zero-shot)
+Overall accuracy: 0.607
+
+Confusion matrix (rows=gt, cols=pred):
+pred           contradiction  entailment  neutral   All
+gt                                                     
+contradiction            108           4      228   340
+entailment                 5         322        8   335
+neutral                   22         126      177   325
+All                      135         452      413  1000
+
+Per-class accuracy:
+gt
+contradiction    0.318
+entailment       0.961
+neutral          0.545
+Name: correct, dtype: float64
+
+Per-class support:
+gt
+contradiction    340
+entailment       335
+neutral          325
+Name: count, dtype: int64

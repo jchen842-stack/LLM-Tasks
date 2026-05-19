@@ -1,0 +1,10 @@
+dev: 0it [00:00, ?it/s]dev: 2218it [00:00, 22172.30it/s]dev: 5292it [00:00, 27205.13it/s]dev: 8680it [00:00, 30248.95it/s]dev: 10001it [00:00, 29709.02it/s]
+Val acc: 0.775
+Traceback (most recent call last):
+  File "code/snli_eval.py", line 182, in <module>
+    main(args)
+  File "code/snli_eval.py", line 153, in main
+    for pre_raw, hyp_raw in src:
+  File "code/snli_eval.py", line 66, in from_file
+    with open(fpath, "r") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'test.txt'
