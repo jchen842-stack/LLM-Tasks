@@ -1,0 +1,15 @@
+               precision    recall  f1-score   support
+
+   entailment       0.94      0.95      0.95       374
+      neutral       0.90      0.89      0.90       294
+contradiction       0.96      0.95      0.95       332
+
+     accuracy                           0.94      1000
+    macro avg       0.93      0.93      0.93      1000
+ weighted avg       0.93      0.94      0.93      1000
+
+
+Confusion matrix (rows=true, cols=pred), order ['entailment', 'neutral', 'contradiction']:
+[[357  16   1]
+ [ 19 262  13]
+ [  3  13 316]]
