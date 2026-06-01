@@ -1,0 +1,26 @@
+neuron,feature,category,iou,feature_length,w_entail,w_neutral,w_contra
+3901,((label:neutral OR hyp:tok:nobody) OR hyp:tok:sleeping),((label,0.330248,3,-216.644028,-212.787704,-217.234955
+2070,((label:entailment OR hyp:tok:standing) OR hyp:tok:walking),((label,0.264986,3,171.321014,171.749069,171.665344
+53,label:contradiction,label,0.496151,1,-10.679077,-10.931328,-11.119192
+3072,(NOT(hyp:tok:person) AND label:contradiction),(NOT(hyp,0.446814,2,-7.18099,-8.09214,-7.901114
+3350,label:contradiction,label,0.521045,1,15.209355,14.846591,15.245126
+2661,(NOT(hyp:tok:for) AND label:contradiction),(NOT(hyp,0.543491,2,-16.264559,-16.480671,-16.560877
+3389,(NOT(hyp:tok:for) AND label:entailment),(NOT(hyp,0.53345,2,3.965391,3.964562,4.074089
+2232,((NOT(hyp:tok:wearing) AND label:contradiction) OR hyp:tok:nobody),((NOT(hyp,0.512045,3,-1.97286,-2.217427,-1.415012
+1375,((label:neutral OR hyp:tok:was) OR hyp:tok:she),((label,0.334094,3,3.798292,3.909742,3.538442
+2763,label:contradiction,label,0.410325,1,14.000875,14.120879,14.375681
+3501,NOT(label:contradiction),NOT(label,0.29221,1,4.332358,4.458888,4.343578
+3719,((NOT(hyp:tok:sitting) AND label:neutral) OR hyp:tok:not),((NOT(hyp,0.328984,3,-9.390581,-8.755463,-9.152267
+3424,((NOT(hyp:tok:there) AND label:contradiction) OR hyp:tok:inside),((NOT(hyp,0.374602,3,11.06912,10.914062,11.337387
+1981,(label:neutral OR hyp:tok:outside),(label,0.390494,2,-6.386759,-6.02505,-6.282344
+2524,label:contradiction,label,0.510086,1,6.777748,6.954251,7.040665
+3855,((label:neutral OR hyp:tok:there) OR hyp:tok:person),((label,0.252499,3,0.310511,0.727833,0.619061
+3121,((label:contradiction OR hyp:tok:to) OR hyp:tok:their),((label,0.312825,3,0.927024,0.848597,0.680564
+2023,((label:entailment OR hyp:tok:person) OR hyp:tok:wearing),((label,0.290323,3,-1.475058,-1.103177,-1.274596
+2582,label:contradiction,label,0.517062,1,8.451504,8.459399,8.676497
+722,label:contradiction,label,0.412844,1,17.162756,17.227715,17.403687
+2403,(NOT(label:entailment) OR hyp:tok:each),(NOT(label,0.258508,2,7.159528,7.517999,7.484285
+1068,((NOT(hyp:tok:outside.) AND label:entailment) OR hyp:tok:each),((NOT(hyp,0.272973,3,-0.150583,0.46049,0.045317
+1372,(NOT(hyp:tok:there) AND label:contradiction),(NOT(hyp,0.454238,2,6.305317,6.372698,6.289502
+1125,((NOT(hyp:tok:to) AND label:contradiction) OR hyp:tok:nobody),((NOT(hyp,0.358369,3,-5.360597,-5.463472,-5.182684
+2543,NOT(label:entailment),NOT(label,0.295996,1,1.422127,1.654896,1.410374
